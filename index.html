@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Morkery</title>
-<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Morkery. The first single, Spinning, is coming soon.">
 <meta name="claude:search" content="A first-look draft of a one-page website for the band Morkery. It leads with the cover art for the first single, Spinning, with a record turning slowly behind the sleeve, and has a sample sign-up box, the story of the name, the band, live dates and contact. Dark forest green with pale mist text and a flower-yellow accent. A band landing page or single launch page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Hanken+Grotesk:wght@400;500;700&family=Michroma&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ section{padding:64px 0;border-top:1px solid var(--forest)}
 .draft{background:var(--mist);color:var(--night);font-family:var(--display);font-size:.6rem;letter-spacing:.14em;padding:10px 0;line-height:1.7}
 .draft .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;justify-content:space-between}
 </style>
-<div class="draft"><div class="wrap"><span>FIRST LOOK. A DRAFT FOR MADDIE AND THE BAND.</span><span>HIDDEN FROM GOOGLE FOR NOW. 28 DECEMBER 2026.</span></div></div>
+<div class="draft"><div class="wrap"><span>FIRST LOOK. A DRAFT FOR MADDIE AND THE BAND.</span><span>WORK IN PROGRESS. 28 DECEMBER 2026.</span></div></div>
 
 <style>
 .hero{background:radial-gradient(120% 90% at 28% 18%,#1E4533 0,#0E2219 46%,var(--night) 82%);overflow:hidden;padding-bottom:72px}
@@ -80,7 +80,7 @@ form label{display:block;font-weight:700;margin-bottom:8px}
         <label for="news-email">Be first to hear Spinning</label>
         <div class="row"><input id="news-email" name="email" type="email" autocomplete="email" placeholder="Your email address"><button class="btn" type="submit">Tell me when it is out</button></div>
         <p class="msg" id="news-msg" role="status"></p>
-        <span class="label">Sample form. Sign-ups switch on when morkery.com goes live</span>
+        <span class="label">Sample form. Sign-ups are not switched on yet</span>
       </form>
     </div>
   </div>
@@ -155,7 +155,7 @@ footer{border-top:1px solid var(--forest);padding:22px 0 44px}
 </style>
 <div class="wrap">
   <div class="notes">
-    <span class="label">This box comes off before the website goes live</span>
+    <span class="label">This box comes off when the seven things are done</span>
     <h2>Maddie and the band, seven things from you</h2>
     <ol>
       <li><strong>The cover.</strong> Two versions of the Spinning cover came over. The later one (1 December, 17:33) is on the page. Say if the other one is the final cover.</li>
@@ -173,7 +173,7 @@ footer{border-top:1px solid var(--forest);padding:22px 0 44px}
 <script>
 document.getElementById('news').addEventListener('submit',function(e){
   e.preventDefault();
-  document.getElementById('news-msg').textContent='Sample form. Nothing was sent. Sign-ups switch on when morkery.com goes live.';
+  document.getElementById('news-msg').textContent='Sample form. Nothing was sent. Sign-ups are not switched on yet.';
   this.reset();
 });
 </script>
